@@ -1,5 +1,3 @@
-# Creating a scene from scratch
-
 ## 1) Create the project folder
 
 We will use this repo (`infinity-engine-sdk7-template`) as a starter scene to get you off the ground faster.
