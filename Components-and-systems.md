@@ -25,6 +25,10 @@ engine.defineComponent('moves-with-world-id', {
 
 
 
+## For Better Results
+
+* Keep the number of tracked `MovesWithWorld` components to a minimum. Parent objects as a much as you can, and assign **just** the parent to `MovesWithWorld`. 
+
 ## Things to keep in mind
 
 * The more items the `MovesWithWorldSystem` has to move, the worse performance will be.
