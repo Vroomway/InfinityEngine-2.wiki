@@ -1,4 +1,4 @@
-## Overview
+# Overview
 
 The process for creating your own scenes is outlined as follows:
 
@@ -249,3 +249,24 @@ if (!parentIt) { //if not parented to _myNonPhysicsScene, must add move with wor
     })
 } 
 ```
+
+
+# FAQs
+
+### How do I start an Infinity Engine scene
+
+This will initialize everything the Infinity Engine scene loaded
+
+```ts
+myScene.init()
+```
+
+
+### How do I stop the Infinity Engine scene
+
+This will unload everything the Infinity Engine scene loaded
+
+```ts
+myScene.destroy()
+```
+

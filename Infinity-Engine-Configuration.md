@@ -31,7 +31,7 @@ See [src/sceneConfigType.ts](https://github.com/Vroomway/InfinityEngine-2/blob/m
 
 Example of a scene config largely inheriting defaults from `src/config.ts`
 
-Example usage can be found here [https://github.com/Vroomway/InfinityEngine-2/blob/main/src/myFirstScene/getting-started.ts#L59](https://github.com/Vroomway/InfinityEngine-2/blob/main/src/myFirstScene/getting-started.ts#L59)
+Example usage can be found here [src/myFirstScene/getting-started.ts#L59](https://github.com/Vroomway/InfinityEngine-2/blob/main/src/myFirstScene/getting-started.ts#L59)
 
 ```ts
 let conf:SceneConfig ={ 
@@ -175,11 +175,11 @@ let conf:SceneConfig ={
 
 You may want to do this if you have a very large scene but want to position where the infinty engine scene spawns
 
-	```ts
-	//src/config.ts#Config.initForEnv()
-	//set infinity engine center here. be considerate of overall scene.json size
-	this.infinEngineCenter = Vector3.create(this.sizeX/2,this.sizeY/2 - 10,this.sizeZ/2)
-	```
+```ts
+//src/config.ts#Config.initForEnv()
+//set infinity engine center here. be considerate of overall scene.json size
+this.infinEngineCenter = Vector3.create(this.sizeX/2,this.sizeY/2 - 10,this.sizeZ/2)
+```
 
 
 ## How do I increase scene size
