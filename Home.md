@@ -11,12 +11,12 @@ Please note this is a work in progress.
 
 ## Quick links:
 
-* [Quick intro](./Quick-intro.md)
-* [Pipeline overview](./Pipeline-overview.md)
-* [Infinity Engine configuration](./Infinity-Engine-configuration.md)
-* [Components and Systems](./Components-and-systems.md)
-* [Creating a scene from scratch](./Creating-a-scene-from-scratch.md)
-* [Debugging](./Debugging.md)
+* [Quick intro](./Quick-intro)
+* [Pipeline overview](./Pipeline-overview)
+* [Infinity Engine configuration](./Infinity-Engine-configuration)
+* [Components and Systems](./Components-and-systems)
+* [Creating a scene from scratch](./Creating-a-scene-from-scratch)
+* [Debugging](./Debugging)
 
 ## Terminology
 
