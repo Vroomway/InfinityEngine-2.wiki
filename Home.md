@@ -9,7 +9,7 @@ Please see the sidebar to the right for the full list of pages.
 Please note this is a work in progress.
 
 
-## Quick links:
+## Quick links
 
 * [Quick intro](./Quick-intro)
 * [Pipeline overview](./Pipeline-overview)
