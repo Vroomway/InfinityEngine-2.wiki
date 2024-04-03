@@ -31,7 +31,7 @@ See [src/sceneConfigType.ts](https://github.com/Vroomway/InfinityEngine-2/blob/m
 
 Example of a scene config largely inheriting defaults from `src/config.ts`
 
-Example usage can be found here [https://github.com/Vroomway/InfinityEngine-2/blob/main/src/myFirstScene/getting-started.ts#L59](https://github.com/Vroomway/InfinityEngine-2/blob/main/src/myFirstScene/getting-started.ts#L59)
+Example usage can be found here [src/myFirstScene/getting-started.ts#L59](https://github.com/Vroomway/InfinityEngine-2/blob/main/src/myFirstScene/getting-started.ts#L59)
 
 ```ts
 let conf:SceneConfig ={ 
@@ -193,11 +193,11 @@ Example you have a 20x20 scene but want the Infinity Engine scene to be 4x4 beca
 
 * **Parcel size:** defines the size of the scene. Set these to match the `tile_dimensions` declared in `scene.json`
 
-	```ts
-	//src/config.ts - line #16
-	const ParcelCountX = 5
-	const ParcelCountZ = 5
-	```
+```ts
+//src/config.ts - line #16
+const ParcelCountX = 5
+const ParcelCountZ = 5
+```
 	
 ## How do I change the Grid loadRadius
 
