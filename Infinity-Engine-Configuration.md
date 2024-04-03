@@ -175,11 +175,11 @@ let conf:SceneConfig ={
 
 You may want to do this if you have a very large scene but want to position where the infinty engine scene spawns
 
-	```ts
-	//src/config.ts#Config.initForEnv()
-	//set infinity engine center here. be considerate of overall scene.json size
-	this.infinEngineCenter = Vector3.create(this.sizeX/2,this.sizeY/2 - 10,this.sizeZ/2)
-	```
+```ts
+//src/config.ts#Config.initForEnv()
+//set infinity engine center here. be considerate of overall scene.json size
+this.infinEngineCenter = Vector3.create(this.sizeX/2,this.sizeY/2 - 10,this.sizeZ/2)
+```
 
 
 ## How do I increase scene size
@@ -193,11 +193,11 @@ Example you have a 20x20 scene but want the Infinity Engine scene to be 4x4 beca
 
 * **Parcel size:** defines the size of the scene. Set these to match the `tile_dimensions` declared in `scene.json`
 
-```ts
-//src/config.ts - line #16
-const ParcelCountX = 5
-const ParcelCountZ = 5
-```
+	```ts
+	//src/config.ts - line #16
+	const ParcelCountX = 5
+	const ParcelCountZ = 5
+	```
 	
 ## How do I change the Grid loadRadius
 
