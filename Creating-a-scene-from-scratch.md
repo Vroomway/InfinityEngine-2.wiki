@@ -1,4 +1,4 @@
-## Overview
+# Overview
 
 The process for creating your own scenes is outlined as follows:
 
