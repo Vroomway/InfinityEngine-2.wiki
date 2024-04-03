@@ -1,1 +1,0 @@
-![](./images/logo-text-512.png)
