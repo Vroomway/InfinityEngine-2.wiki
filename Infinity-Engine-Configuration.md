@@ -1,4 +1,4 @@
-### Infinity Engine defaults
+# Infinity Engine defaults
 
 default properties used by the engine. These can be over-ridden on a per-scene basis.
 
@@ -12,7 +12,7 @@ GRID_DEBUG_DEFAULTS    // #148 - the defaults when grid debug is enabled
 ```
 
 
-### SceneConfig
+# SceneConfig
 
 See [src/sceneConfigType.ts](https://github.com/Vroomway/InfinityEngine-2/blob/main/src/sceneConfigType.ts) for configuration types
 
@@ -171,7 +171,7 @@ let conf:SceneConfig ={
 
 # FAQs
 
-### How do I change Infinity Engine scene center 
+## How do I change Infinity Engine scene center 
 
 You may want to do this if you have a very large scene but want to position where the infinty engine scene spawns
 
@@ -182,7 +182,7 @@ You may want to do this if you have a very large scene but want to position wher
 	```
 
 
-### How do I increase scene size
+## How do I increase scene size
 
 * update scene.json
 * update config at `src/config.ts`
@@ -199,7 +199,7 @@ Example you have a 20x20 scene but want the Infinity Engine scene to be 4x4 beca
 	const ParcelCountZ = 5
 	```
 	
-### How do I change the Grid loadRadius
+## How do I change the Grid loadRadius
 
 It defaults to 50% the size of the scene AKA will be the full scene
 
