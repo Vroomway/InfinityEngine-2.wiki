@@ -88,7 +88,7 @@ Inside the `src/myFirstScene/getting-started.ts#createSceneConfig()` method. Adj
 
 1) **Define scene configuration:**
 
-	See full description of each option here: [Infinity Engine Configuration](./infinity-engine-config.md)
+	See full description of each option here: [Infinity Engine Configuration](./Infinity-Engine-Configuration)
 
 	Inside the `src/myFirstScene/getting-started.ts#createSceneConfig()` method. Adjust as nessesary:
 	> NOTE: All code for `src/myFirstScene/getting-started.ts#initMyFirstScene()` is already there just commented out.  You can uncomment or copy paste what is here into it
