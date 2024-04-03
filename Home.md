@@ -8,21 +8,17 @@ Please see the sidebar to the right for the full list of pages.
 
 Please note this is a work in progress.
 
----
 
+## Quick links:
 
-### Tools Used
+* [Quick intro](./Quick-intro.md)
+* [Pipeline overview](./Pipeline-overview.md)
+* [Infinity Engine configuration](./Infinity-Engine-configuration.md)
+* [Components and Systems](./Components-and-systems.md)
+* [Creating a scene from scratch](./Creating-a-scene-from-scratch.md)
+* [Debugging](./Debugging.md)
 
-| Tool                    | Desc
-| ---                     | ---
-| Blender                 | Used to create models and run plugins described below <https://www.blender.org>
-| CannonJS                | Physic engine.  See docs here for more details <https://github.com/schteppe/cannon.js>
-| DCL Cannon Collider     | Blender Plugin. Reads meshes and generates cannon colliders with some physics. See docs here more more details: <https://github.com/stom66/blender-dcltk-cannon-colliders>
-| DCL Scene Slicer        | Blender Plugin. Slices a large scene into tiles to be rendered by Infinity Engine. See docs here for more details: <https://github.com/stom66/blender-dcltk-scene-slicer>
-| Skybox Image Generator  | Generates 360 degree skyboxes
-
-
-### Terminology
+## Terminology
 
 | Term                      | Desc
 | ---                       | ---
@@ -33,8 +29,18 @@ Please note this is a work in progress.
 | SkyBox                    | Hide the default DCL skybox and surround scene with a custom one
 | Spacial Partition         | To optimize managing a large number of objects we break them down into smaller chunks. Read more about the concept here: <https://gameprogrammingpatterns.com/spatial-partition.html>
 
+## Tools used
 
-### Folder Structure
+| Tool                    | Desc
+| ---                     | ---
+| Blender                 | Used to create models and run plugins described below <https://www.blender.org>
+| CannonJS                | Physic engine.  See docs here for more details <https://github.com/schteppe/cannon.js>
+| DCL Cannon Collider     | Blender Plugin. Reads meshes and generates cannon colliders with some physics. See docs here more more details: <https://github.com/stom66/blender-dcltk-cannon-colliders>
+| DCL Scene Slicer        | Blender Plugin. Slices a large scene into tiles to be rendered by Infinity Engine. See docs here for more details: <https://github.com/stom66/blender-dcltk-scene-slicer>
+| Skybox Image Generator  | Generates 360 degree skyboxes
+
+
+## Repository folder structure
 
 | Folder 	                        | Desc
 | ---		                          | ---

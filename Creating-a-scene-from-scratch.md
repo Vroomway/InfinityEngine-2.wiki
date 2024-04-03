@@ -1,3 +1,23 @@
+## Overview
+
+The process for creating your own scenes is outlined as follows:
+
+* Clone the starter template
+* Create your scene in Blender
+* Export the scene meshes with the Scene Slicer plugin
+* Export the scene colliders with the Cannon Collider plugin
+* Configure the Infinity Engine to use your scene  
+    *  See [Infinity Engine Configuration]
+
+
+### How the exported files are used:
+
+![image](./images/pipeline-overview.png)
+
+---
+
+# Creating a scene from scratch:
+
 ## 1) Create the project folder
 
 We will use this repo (`infinity-engine-sdk7-template`) as a starter scene to get you off the ground faster.
