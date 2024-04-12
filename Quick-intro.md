@@ -1,13 +1,39 @@
 
-# This needs tidying up...
+## Why use the Infinity Engine?
 
-TODO: 
-* Add in some introductory text
-* Explain what Infinity Engine does
-* Roughly explain how it works, benefits, etc enough to get the idea over
-* Give the user the bare-minimum required to get the examples running
-* Direct their attention to the config files and talk about some common config values
-* Encourage them to check out the scene-from-scratch guide next
+* Want to fit more than your scene boundaries allows?
+* Want to simulate physics differently that the default one Decentraland offers
+* Not happy with the current Decentraland player controls?
+
+If you answered "yes" to one or more of the questions above then Infinity Engine might be for you.  The Infinity Engine enables you to workaround the limitations Decentraland has around Player Controls and Scene boundaries.
+
+## How does it work?
+
+The Infinity Engine holds the player in an invisible box called the Avatar Trap and instead moves the scene around the player. 
+
+The moving of the scene around the player gives the illusion of the player moving through the scene and allows you to simlulate any player control movement style you like.  Movement such as flying, jumping 10 meters high, etc.
+
+Moving of the scene instead of the player allows the Infinity Engine to workaround scene bounds issue.  The models come to the player and as long as the model can fit inside the scene boundary as the player "moves to the model" it will appear within the bounds of your scene.  You can have 100x100x100 size scenes simulated inside a 1x1 parcel.
+
+
+## Try it out
+
+**Previewing the scene**
+
+1. Download this repository.
+
+2. Install the [Decentraland Editor](https://docs.decentraland.org/creator/development-guide/sdk7/editor/)
+
+3. Open the repository folder in Visual Studio Code.
+
+4. Open the Decentraland Editor tab, and press **Run Scene**
+
+Alternatively, you can use the command line. Inside this scene root directory run:
+
+```
+npm install
+npm run start
+```
 
 
 ## Demo files
@@ -61,3 +87,16 @@ Some of the most common config options are covered below:
 	  "any", // if set to any will allow anyone to see
 	];
 	```
+
+
+
+
+### This needs tidying up...
+
+TODO: 
+* Add in some introductory text
+* Explain what Infinity Engine does
+* Roughly explain how it works, benefits, etc enough to get the idea over
+* Give the user the bare-minimum required to get the examples running
+* Direct their attention to the config files and talk about some common config values
+* Encourage them to check out the scene-from-scratch guide next

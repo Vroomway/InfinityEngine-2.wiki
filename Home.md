@@ -16,6 +16,7 @@ Please note this is a work in progress.
 * [Infinity Engine configuration](./Infinity-Engine-configuration)
 * [Components and Systems](./Components-and-systems)
 * [Creating a scene from scratch](./Creating-a-scene-from-scratch)
+* [Optimizing](./Optimizing)
 * [Debugging](./Debugging)
 
 ## Terminology
