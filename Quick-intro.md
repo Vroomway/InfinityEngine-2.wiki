@@ -1,3 +1,4 @@
+<img align="right" width="100" height="100" src="./images/logo-text-512.png" style="margin-right: 1em; /">
 
 ## Why use the Infinity Engine?
 
