@@ -1,4 +1,4 @@
-Building ontop of the Ininity Engine adds another layer of processing to the scene as a whole.  Performance may suffer.  If you follow best practices however
+Building ontop of the Ininity Engine adds another layer of processing to the scene as a whole and could impact performance.  Follow these best practices to ensure your scene runs smooth as possible.
 
 ## For Better Results
 
